@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Subhashree ❤️</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+font-family:'Segoe UI',sans-serif;
+background:linear-gradient(135deg,#160b2e,#47145c,#a12b70);
+color:white;text-align:center;min-height:100vh;
+overflow-x:hidden;
+}
+.container{padding:65px 20px;max-width:850px;margin:auto}
+.tag{color:#ffb5e2;letter-spacing:4px;font-size:12px}
+h1{font-size:clamp(38px,9vw,75px);margin:22px 0;color:#ffd6ed;text-shadow:0 0 25px #ff64bc}
+.subtitle{font-size:18px;color:#ffe2f2;line-height:1.7}
+.cake{font-size:90px;margin:25px;animation:bounce 2s infinite}
+@keyframes bounce{50%{transform:translateY(-15px)}}
+.card{
+background:#ffffff15;border:1px solid #ffffff35;
+backdrop-filter:blur(15px);border-radius:25px;
+padding:30px;margin:30px auto;max-width:600px;
+box-shadow:0 10px 40px #0003;
+}
+button{
+border:0;border-radius:50px;padding:15px 28px;
+background:linear-gradient(90deg,#ff62b0,#b36aff);
+color:white;font-size:16px;font-weight:bold;
+cursor:pointer;margin:12px;
+transition:.3s;
+}
+button:hover{transform:scale(1.06)}
+#letter{display:none;line-height:2;color:#ffe5f4;font-size:17px}
+.heart{position:fixed;bottom:-30px;animation:float 7s linear infinite;pointer-events:none}
+@keyframes float{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+footer{padding:30px;color:#ffcce7;font-size:13px}
+#surprise{display:none;font-size:25px;line-height:1.8}
+</style>
+</head>
+<body>
+
+<div class="container">
+<div class="tag">A SPECIAL DAY FOR A SPECIAL PERSON</div>
+
+<h1>Happy Birthday<br>Subhashree! ❤️</h1>
+
+<p class="subtitle">
+Today is not just another day...<br>
+It's the birthday of someone truly special! ✨
+</p>
+
+<div class="cake">🎂</div>
+
+<div class="card">
+<h2>Dear Subhashree 💗</h2>
+<p style="margin-top:15px;line-height:1.8">
+May your life always be filled with happiness,
+beautiful memories, endless smiles and wonderful surprises.
+Keep shining and keep being the amazing person you are!
+</p>
+</div>
+
+<button onclick="openLetter()">💌 Open Your Special Letter</button>
+
+<div class="card" id="letter">
+<h2>A Little Message For You ❤️</h2>
+<p>
+Dear Subhashree,<br>
+Happy Birthday! 🥳<br>
+I hope this new chapter of your life brings you
+lots of happiness, success and unforgettable moments.
+Thank you for being such a wonderful friend.
+May all your beautiful dreams come true.
+<br><br>
+Never stop smiling, because your smile makes
+every moment brighter! 💖
+<br><br>
+Once Again, Happy Birthday! 🎂
+</p>
+</div>
+
+<button onclick="celebrate()">🎁 Open Your Surprise</button>
+
+<div class="card" id="surprise">
+🎉 SURPRISE! 🎉<br>
+You are one of a kind! 💖<br>
+Stay happy, stay blessed! 🌸
+</div>
+
+</div>
+
+<footer>Made with ❤️ for Subhashree</footer>
+
+<script>
+function openLetter(){
+document.getElementById('letter').style.display='block';
+document.getElementById('letter').scrollIntoView({behavior:'smooth'});
+}
+function celebrate(){
+document.getElementById('surprise').style.display='block';
+document.getElementById('surprise').scrollIntoView({behavior:'smooth'});
+for(let i=0;i<60;i++){
+let el=document.createElement('div');
+el.innerHTML=['❤️','💖','✨','🎉','🌸'][Math.floor(Math.random()*5)];
+el.style.position='fixed';
+el.style.left=Math.random()*100+'vw';
+el.style.top='-30px';
+el.style.fontSize=(20+Math.random()*20)+'px';
+el.style.pointerEvents='none';
+el.style.animation='float '+(3+Math.random()*4)+'s linear forwards';
+document.body.appendChild(el);
+setTimeout(()=>el.remove(),7500);
+}
+}
+setInterval(()=>{
+let h=document.createElement('div');
+h.className='heart';
+h.innerHTML='❤️';
+h.style.left=Math.random()*100+'vw';
+h.style.fontSize=(15+Math.random()*20)+'px';
+document.body.appendChild(h);
+setTimeout(()=>h.remove(),7000);
+},500);
+</script>
+</body>
+</html>
